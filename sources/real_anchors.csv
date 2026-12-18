@@ -1,0 +1,19 @@
+anchor,value,unit,how_used,source_url,downloaded
+Kaspi Delivery seller tariffs from 3 Feb 2025,see tariffs_2025.csv,KZT excl. VAT,delivery fee per order in 2025,https://guide.kaspi.kz/cdn/content/pay/product/documents/Magazin/Informatsiya-o-stoimosti-uslug-k-dogovoru-s-Kaspi-Magazinom-Kaspi-Dostavka.pdf,2026-12-18
+Kaspi Delivery seller tariffs from 1 Jan 2026,see tariffs_2026.csv,KZT excl. VAT,delivery fee per order in 2026,https://guide.kaspi.kz/partner/ru/shop/delivery/shipping/q2288,2026-12-18
+Sales commission excl. VAT: most categories,10.9,%,commission per order (unchanged 2025-2026 excl. VAT),https://guide.kaspi.kz/partner/ru/shop/conditions/q4468 ; summary: https://konabayev.com/ru/blog/kaspi-commission-2026/,2026-12-18
+Sales commission excl. VAT: food / medicines,6.4,%,commission per order,https://konabayev.com/ru/blog/kaspi-commission-2026/,2026-12-18
+Sales commission excl. VAT: jewelry / accessories,13.5,%,commission per order,https://konabayev.com/ru/blog/kaspi-commission-2026/,2026-12-18
+VAT rate 2025,12,%,VAT added to fee and commission in 2025,Tax Code of RK (2025),2026-12-18
+VAT rate 2026,16,%,VAT added to fee and commission in 2026,https://konabayev.com/ru/blog/kaspi-commission-2026/ (Tax Code art. 503),2026-12-18
+Kaspi e-commerce GMV per consumer 2025,332000,KZT,average order value = 332000 / 24.8 = ~13400 KZT (calibration target 2025),https://ml.globenewswire.com/Resource/Download/fc4b450f-8b7f-4f16-a318-0b724a269a49,2026-12-18
+Kaspi e-commerce purchases per consumer 2025,24.8,purchases,same,https://ml.globenewswire.com/Resource/Download/fc4b450f-8b7f-4f16-a318-0b724a269a49,2026-12-18
+Population Kazakhstan 1 Jun 2026,20575979,people,buyer city shares,https://stat.gov.kz/region/,2026-12-18
+Population Almaty city 1 Jun 2026,2366525,people,buyer city share 11.5%,https://stat.gov.kz/region/,2026-12-18
+Population Astana city 1 Jun 2026,1674699,people,buyer city share 8.1%,https://stat.gov.kz/region/,2026-12-18
+Population Shymkent city 1 Jun 2026,1308120,people,buyer city share 6.4%,https://stat.gov.kz/region/,2026-12-18
+Inflation Jun 2026 YoY,10.3,%,2026 prices and costs = 2025 x 1.103,https://stat.gov.kz/region/,2026-12-18
+Delivery subsidies by Kaspi,85 bn (2025) / 100 bn (2026 plan),KZT,evidence only,https://digitalbusiness.kz/2025-12-15/kaspi-magazin-menyaet-tarifi-dostavki-dlya-prodavtsov/,2026-12-18
+Orders delivered by Kaspi in 2025,150+ mn,orders,evidence only,https://finratings.kz/news/9941-kaspi-dostavka-stanet-dorozhe-kogo-zatronut-novye-tarify-s-2026-goda/,2026-12-18
+e-Commerce 3P take rate 2Q25 -> 2Q26,14.5 -> 16.1,%,evidence only (seller pays a bigger share of GMV),https://ir.kaspi.kz/media/2Q_2026_Presentation.pdf,2026-12-18
+Ad & delivery revenue growth 2Q26 YoY,49,%,evidence only,https://ir.kaspi.kz/media/2Q_2026_Presentation.pdf,2026-12-18

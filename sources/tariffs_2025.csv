@@ -1,0 +1,7 @@
+valid_from,value_min_kzt,value_max_kzt,weight_min_kg,weight_max_kg,city_kzt,express_kzt,kazakhstan_kzt,source_url,downloaded
+2025-02-03,0,5000,0,9999,0,0,0,https://guide.kaspi.kz/cdn/content/pay/product/documents/Magazin/Informatsiya-o-stoimosti-uslug-k-dogovoru-s-Kaspi-Magazinom-Kaspi-Dostavka.pdf,2026-12-18
+2025-02-03,5000,15000,0,9999,699,799,799,same,2026-12-18
+2025-02-03,15000,99999999,0,5,799,1499,1299,same,2026-12-18
+2025-02-03,15000,99999999,5,15,999,1499,1699,same,2026-12-18
+2025-02-03,15000,99999999,15,50,2299,2999,3599,same,2026-12-18
+2025-02-03,15000,99999999,50,9999,3999,5599,6499,same,2026-12-18

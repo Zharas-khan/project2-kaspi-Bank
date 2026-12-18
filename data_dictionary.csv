@@ -1,0 +1,24 @@
+column,meaning,type,unit,allowed_range,missing_code
+order_id,Unique order number (anonymous),text,-,O + 8 hex characters,none (never missing)
+seller_id,Anonymous seller number,text,-,S0001-S0400,none
+order_date,Date the order was placed,date,YYYY-MM-DD,2025-02-01..2025-06-30 and 2026-02-01..2026-06-30,none
+year,Year of the order (period: 2025 = old tariff; 2026 = new tariff),integer,year,2025 or 2026,none
+month,Month of the order,integer,month,2-6,none
+category,Product category of the seller,categorical,-,10 categories (Electronics ... Pharmacy),none
+seller_city,City the seller ships from,categorical,-,Almaty / Astana / Shymkent / Other,none (gaps filled from the same seller)
+buyer_city,City of the buyer,categorical,-,Almaty / Astana / Shymkent / Other,none
+delivery_type,Kaspi Delivery tariff type,categorical,-,City / Express / Kazakhstan,none
+order_band,Order value band used by the tariff table,categorical,KZT,<5k / 5-10k / 10-15k / 15k+,none
+order_value_kzt,Price paid by the buyer,numeric,KZT,> 0 (610-176900 in data),none (0 rows removed)
+items_qty,Items in the order,integer,pieces,1-6,none (-1 typos set to 1)
+weight_kg,Parcel weight,numeric,kg,0.05-150,none (filled with category median; see weight_imputed)
+weight_imputed,1 = weight was missing and filled,binary,-,0/1,none
+cogs_kzt,Seller's cost of the goods,numeric,KZT,> 0,none (filled; see cogs_imputed)
+cogs_imputed,1 = cost was missing and filled,binary,-,0/1,none
+packaging_kzt,Seller's packaging cost,numeric,KZT,80-330,none (filled with seller median of that year)
+commission_kzt,Kaspi sales commission incl. VAT,numeric,KZT,>= 0,none
+delivery_fee_kzt,Kaspi Delivery fee paid by the seller incl. VAT,numeric,KZT,>= 0 (0 = free delivery in 2025 under 5000 KZT),none
+profit_kzt,Order profit = value - cogs - packaging - commission - delivery fee,numeric,KZT,any (negative = loss),none
+margin_pct,TARGET (H0-1 and H0-2): profit / order value x 100,numeric,%,-100..100,none
+delivery_share_pct,Delivery fee / order value x 100,numeric,%,0-100,none
+loss_order,TARGET (H0-3): 1 = order lost money (profit < 0),binary,-,0/1,none
